@@ -1,16 +1,16 @@
 {
-    "marked@18.0.14": {
+    "marked@18.3.0": {
         "licenses": "MIT",
         "repository": "https://github.com/markedjs/marked",
         "publisher": "Christopher Jeffrey",
         "path": "node_modules/marked",
-        "licenseFile": "downloads/marked@18.0.14-LICENSE.txt"
+        "licenseFile": "downloads/marked@18.3.0-LICENSE.txt"
     },
-    "turndown@7.2.4": {
+    "turndown@7.2.5": {
         "licenses": "MIT",
         "repository": "https://github.com/mixmark-io/turndown",
         "publisher": "Dom Christie",
         "path": "node_modules/turndown",
-        "licenseFile": "downloads/turndown@7.2.4-LICENSE.txt"
+        "licenseFile": "downloads/turndown@7.2.5-LICENSE.txt"
     }
 }

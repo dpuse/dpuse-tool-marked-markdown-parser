@@ -1,7 +1,7 @@
 {
     "packages": [
-        "marked@18.0.14",
-        "turndown@7.2.4"
+        "marked@18.3.0",
+        "turndown@7.2.5"
     ],
     "external": []
 }
