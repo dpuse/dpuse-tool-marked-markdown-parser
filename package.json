@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-marked-markdown-parser",
-    "version": "1.0.114",
+    "version": "1.0.115",
     "private": false,
     "description": "A library that wraps the Marked markdown parser and the Turndown HTML-to-markdown converter.",
     "license": "MIT",
@@ -79,6 +79,6 @@
         "vite": "^8.4.0",
         "vite-plugin-dts": "^5.1.2",
         "vitest": "^5.1.2",
-        "wrangler": "^4.169.0"
+        "wrangler": "^4.171.0"
     }
 }
