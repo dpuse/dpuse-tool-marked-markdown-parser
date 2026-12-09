@@ -5,6 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 [![CI](https://github.com/dpuse/dpuse-tool-marked-markdown-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-marked-markdown-parser/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/dpuse/dpuse-tool-marked-markdown-parser/actions/workflows/codeql.yml/badge.svg)](https://github.com/dpuse/dpuse-tool-marked-markdown-parser/security/code-scanning)
+![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdpuse%2Fdpuse-tool-marked-markdown-parser%2Fmain%2Fcode-health-reports%2Fvitest%2Fbadge.json)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dpuse_dpuse-tool-marked-markdown-parser&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dpuse_dpuse-tool-marked-markdown-parser)
 [![DPUse version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.dpuse.app%2Fconfigs%2Fdpuse-tool-marked-markdown-parser&query=%24.data.version&prefix=v&label=DPUse&color=blue)](https://github.com/dpuse/dpuse-tool-marked-markdown-parser/releases/latest)
 [![npm version](https://img.shields.io/npm/v/@dpuse/dpuse-tool-marked-markdown-parser?label=npm)](https://www.npmjs.com/package/@dpuse/dpuse-tool-marked-markdown-parser)
@@ -15,15 +16,9 @@ A library that wraps the Marked markdown parser and the Turndown HTML-to-markdow
 
 ## About DPUse
 
-DPUse (Data Positioning & Use) is a browser-based app that helps you prepare your data for use in two main steps: Sourcing and Contextualising. Once your data is contextualised, Presentations and Cookbooks give you two ways to put it to use.
+DPUse (Data Positioning & Use) is a browser-based app that gathers your data and puts it in context. You can then explore it through ready-made presentations or follow recipes to build your own data apps.
 
-**Sourcing** uses Connectors to link to applications, databases, file stores, and curated datasets. These Connections help you set up tabular Data Views from your sources.
-
-**Contextualising** maps events from your Data Views to detailed Context Models. These models give the DPUse Engine the structure it needs to create clear transactions, facts, or observations.
-
-**Presentations** use ready-made Presenters to show your contextualised data in a meaningful way as soon as it's ready.
-
-**Cookbooks** of Recipes guide you in building Data Apps, and additional Presenters, with your contextualised data using your preferred tools.
+Read more in [About DPUse](https://www.dpuse.app/guide/getting-started/what-is-dpuse).
 
 ## Introduction
 
@@ -51,7 +46,7 @@ This [package](https://www.npmjs.com/package/@dpuse/dpuse-tool-marked-markdown-p
 npm install @dpuse/dpuse-tool-marked-markdown-parser
 ```
 
-_Requires [Node.js](https://nodejs.org/) 24 or later, [npm](https://www.npmjs.com/) 12 or later._
+_Requires [Node.js](https://nodejs.org/) 26 or later, [npm](https://www.npmjs.com/) 12 or later._
 
 To work on the source instead, clone this repository.
 
@@ -100,8 +95,8 @@ License data is updated each time `npm run document` is run, using [CycloneDX](h
 
 The dependency tree below shows how each package in the table above is reached — direct and transitive — along with its installed version, release date, and update status. A package that does not ship itself, such as one whose parts are bundled separately, is left out and what ships beneath it is shown in its place. Packages flagged ❗ have a newer version available; ⚠️ indicates a package that hasn't been updated in the last 6 months or longer. Neither flag necessarily indicates a problem: we let new releases stabilise before upgrading, and some packages are mature and stable (have limited or no dependencies), so they require no active development.
 
-- **[marked](https://github.com/markedjs/marked)** 18.3.0 — this month: 2026-11-24
-- **[turndown](https://github.com/mixmark-io/turndown)** 7.2.5 — this month: 2026-11-04
+- **[marked](https://github.com/markedjs/marked)** 18.3.0 — this month: 2026-11-24 → latest: 18.4.1 — this month: 2026-12-08 ❗
+- **[turndown](https://github.com/mixmark-io/turndown)** 7.2.5 — 1 mth ago: 2026-11-04
 
 <!-- DEPENDENCY_LICENSES_END -->
 
