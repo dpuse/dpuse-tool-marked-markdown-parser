@@ -1,7 +1,7 @@
 {
   "metadata": {
     "version": "0.14.0",
-    "generatedAt": "2026-11-28T12:02:41.389Z",
+    "generatedAt": "2026-12-19T16:48:19.997Z",
     "integration": "vite",
     "sources": false,
     "gzip": true,
@@ -21,8 +21,8 @@
       "name": "[unassigned]",
       "type": "other",
       "format": "other",
-      "uncompressed": 5403,
-      "gzip": 252,
+      "uncompressed": 6037,
+      "gzip": 261,
       "brotli": 0,
       "parent": "dist/dpuse-tool-marked-markdown-parser.es.js"
     },
@@ -30,8 +30,8 @@
       "kind": "asset",
       "name": "dist/dpuse-tool-marked-markdown-parser.es.js",
       "type": "script",
-      "uncompressed": 79477,
-      "gzip": 21791,
+      "uncompressed": 88716,
+      "gzip": 24187,
       "brotli": 0
     },
     {
@@ -39,15 +39,15 @@
       "name": "node_modules/marked/lib/marked.esm.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 54651
+      "uncompressed": 62034
     },
     {
       "kind": "chunk",
       "name": "node_modules/marked/lib/marked.esm.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 60940,
-      "gzip": 16941,
+      "uncompressed": 69682,
+      "gzip": 19356,
       "brotli": 0,
       "parent": "dist/dpuse-tool-marked-markdown-parser.es.js"
     },
@@ -63,8 +63,8 @@
       "name": "node_modules/turndown/lib/turndown.browser.es.js",
       "type": "script",
       "format": "esm",
-      "uncompressed": 12928,
-      "gzip": 4441,
+      "uncompressed": 12791,
+      "gzip": 4412,
       "brotli": 0,
       "parent": "dist/dpuse-tool-marked-markdown-parser.es.js"
     },
@@ -81,7 +81,7 @@
       "type": "script",
       "format": "esm",
       "uncompressed": 206,
-      "gzip": 157,
+      "gzip": 158,
       "brotli": 0,
       "parent": "dist/dpuse-tool-marked-markdown-parser.es.js"
     }

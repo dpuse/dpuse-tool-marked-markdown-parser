@@ -86,16 +86,16 @@ npm install
 
 License data is updated each time `npm run document` is run, using [CycloneDX](https://github.com/CycloneDX/cyclonedx-node-npm). The following table lists every package whose code, styles or assets are included in this project's build, as recorded by the build itself. Modules loaded at run time are not included; each documents its own. These dependencies have been checked and confirmed to use MIT, all of which allow commercial use. All are used as published. Where the build has to adjust a dependency so it can be bundled, the adjustment only affects how its files are located and loaded, never what the code does. Developers cloning this repository should independently verify development dependencies.
 
-| Dependency                                         | Version | License(s) | Document                                                 |
-| :------------------------------------------------- | :-----: | :--------- | :------------------------------------------------------- |
-| [marked](https://github.com/markedjs/marked)       | 18.3.0  | MIT        | [LICENSE](licenses/downloads/marked@18.3.0-LICENSE.txt)  |
-| [turndown](https://github.com/mixmark-io/turndown) |  7.2.5  | MIT        | [LICENSE](licenses/downloads/turndown@7.2.5-LICENSE.txt) |
+| Dependency                                         | Version | License(s) | Document                                                                                                                      |
+| :------------------------------------------------- | :-----: | :--------- | :---------------------------------------------------------------------------------------------------------------------------- |
+| [marked](https://github.com/markedjs/marked)       | 18.4.2  | MIT        | [LICENSE](https://github.com/dpuse/dpuse-tool-marked-markdown-parser/blob/main/licenses/downloads/marked@18.4.2-LICENSE.txt)  |
+| [turndown](https://github.com/mixmark-io/turndown) |  7.2.5  | MIT        | [LICENSE](https://github.com/dpuse/dpuse-tool-marked-markdown-parser/blob/main/licenses/downloads/turndown@7.2.5-LICENSE.txt) |
 
 ### Dependency Tree
 
 The dependency tree below shows how each package in the table above is reached — direct and transitive — along with its installed version, release date, and update status. A package that does not ship itself, such as one whose parts are bundled separately, is left out and what ships beneath it is shown in its place. Packages flagged ❗ have a newer version available; ⚠️ indicates a package that hasn't been updated in the last 6 months or longer. Neither flag necessarily indicates a problem: we let new releases stabilise before upgrading, and some packages are mature and stable (have limited or no dependencies), so they require no active development.
 
-- **[marked](https://github.com/markedjs/marked)** 18.3.0 — this month: 2026-11-24 → latest: 18.4.1 — this month: 2026-12-08 ❗
+- **[marked](https://github.com/markedjs/marked)** 18.4.2 — this month: 2026-12-15
 - **[turndown](https://github.com/mixmark-io/turndown)** 7.2.5 — 1 mth ago: 2026-11-04
 
 <!-- DEPENDENCY_LICENSES_END -->
@@ -110,11 +110,11 @@ _Note: Sonda's Vite reports currently exclude CSS files, since Vite does not gen
 
 | Chunk/Module/File                                             | Composition                                                                                    |
 | :------------------------------------------------------------ | :--------------------------------------------------------------------------------------------- |
-| **dist/dpuse-tool-marked-markdown-parser.es.js**              | 77.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;21.3&nbsp;kB&nbsp;·&nbsp;100.0%&nbsp;of&nbsp;the&nbsp;build |
-| &nbsp;&nbsp;&nbsp;&nbsp;marked → lib/marked.esm.js            | `███████████████░░░░░`&nbsp;76.7%&nbsp;·&nbsp;59.5&nbsp;kB                                     |
-| &nbsp;&nbsp;&nbsp;&nbsp;turndown → lib/turndown.browser.es.js | `███░░░░░░░░░░░░░░░░░`&nbsp;16.3%&nbsp;·&nbsp;12.6&nbsp;kB                                     |
-| &nbsp;&nbsp;&nbsp;&nbsp;src → index.ts                        | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.3%&nbsp;·&nbsp;206&nbsp;B                                        |
-| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)   | `█░░░░░░░░░░░░░░░░░░░`&nbsp;6.8%&nbsp;·&nbsp;5.3&nbsp;kB                                       |
+| **dist/dpuse-tool-marked-markdown-parser.es.js**              | 86.6&nbsp;kB&nbsp;·&nbsp;gzip&nbsp;23.6&nbsp;kB&nbsp;·&nbsp;100.0%&nbsp;of&nbsp;the&nbsp;build |
+| &nbsp;&nbsp;&nbsp;&nbsp;marked → lib/marked.esm.js            | `████████████████░░░░`&nbsp;78.5%&nbsp;·&nbsp;68.0&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;turndown → lib/turndown.browser.es.js | `███░░░░░░░░░░░░░░░░░`&nbsp;14.4%&nbsp;·&nbsp;12.5&nbsp;kB                                     |
+| &nbsp;&nbsp;&nbsp;&nbsp;src → index.ts                        | `░░░░░░░░░░░░░░░░░░░░`&nbsp;0.2%&nbsp;·&nbsp;206&nbsp;B                                        |
+| &nbsp;&nbsp;&nbsp;&nbsp;(bundler output, whitespace & JSON)   | `█░░░░░░░░░░░░░░░░░░░`&nbsp;6.8%&nbsp;·&nbsp;5.9&nbsp;kB                                       |
 
 Bars show each row's share of its output file.
 
@@ -157,7 +157,7 @@ This section is updated each time `npm run document` is run. Settings come from 
 | :------------------ | :----- | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Vulnerability audit | ✅ On  | [npm audit](https://docs.npmjs.com/cli/commands/npm-audit) fails when a shipped dependency has any known vulnerability, or a development dependency has a high or critical one. Part of the [CI workflow](https://github.com/dpuse/dpuse-tool-marked-markdown-parser/actions/workflows/ci.yml) on every push and pull request to `main`. |
 | Supply chain risk   | ✅ On  | [Socket.dev](https://socket.dev) flags malicious packages, typosquatting and suspicious behaviour that may not yet have a CVE.                                                                                                                                                                                                           |
-| Security alerts     | ✅ On  | [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) alerts when a dependency has a known vulnerability, using the GitHub Advisory Database.                                                                                                                                                                         |
+| Security alerts     | ❌ Off | [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) alerts when a dependency has a known vulnerability, using the GitHub Advisory Database.                                                                                                                                                                         |
 | Dependency updates  | ❌ Off | [GitHub Dependabot](https://docs.github.com/en/code-security/dependabot) can open pull requests for new and vulnerable dependency versions. Dependencies are updated by hand with `npm run check` instead.                                                                                                                               |
 
 ### OpenSSF 🚧
