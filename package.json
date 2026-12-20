@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-tool-marked-markdown-parser",
-    "version": "1.0.117",
+    "version": "1.0.118",
     "private": false,
     "description": "A library that wraps the Marked markdown parser and the Turndown HTML-to-markdown converter.",
     "license": "MIT",
@@ -61,7 +61,7 @@
         "test": "node -e \"import('@dpuse/dpuse-development').then(m => m.testProject())\""
     },
     "dependencies": {
-        "@dpuse/dpuse-shared": "^1.0.283",
+        "@dpuse/dpuse-shared": "^1.0.285",
         "marked": "^18.4.2",
         "turndown": "^7.2.5"
     },
