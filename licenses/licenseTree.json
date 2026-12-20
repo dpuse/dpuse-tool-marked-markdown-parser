@@ -1,5 +1,5 @@
 {
-  "version": "1.0.115",
+  "version": "1.0.116",
   "name": "@dpuse/dpuse-tool-marked-markdown-parser",
   "dependencies": {
     "@dpuse/dpuse-development": {
@@ -125,74 +125,7 @@
           }
         },
         "@dpuse/dpuse-shared": {
-          "version": "1.0.282",
-          "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.282.tgz",
-          "overridden": false,
-          "dependencies": {
-            "file-type": {
-              "version": "22.4.0",
-              "resolved": "https://registry.npmjs.org/file-type/-/file-type-22.4.0.tgz",
-              "overridden": false,
-              "dependencies": {
-                "@tokenizer/inflate": {
-                  "version": "0.6.1",
-                  "resolved": "https://registry.npmjs.org/@tokenizer/inflate/-/inflate-0.6.1.tgz",
-                  "overridden": false,
-                  "dependencies": {
-                    "debug": {
-                      "version": "4.4.3"
-                    },
-                    "strtok3": {
-                      "version": "10.10.1"
-                    },
-                    "token-types": {
-                      "version": "6.2.1"
-                    }
-                  }
-                },
-                "strtok3": {
-                  "version": "10.10.1",
-                  "resolved": "https://registry.npmjs.org/strtok3/-/strtok3-10.10.1.tgz",
-                  "overridden": false,
-                  "dependencies": {
-                    "@tokenizer/token": {
-                      "version": "1.0.0",
-                      "resolved": "https://registry.npmjs.org/@tokenizer/token/-/token-1.0.0.tgz",
-                      "overridden": false
-                    }
-                  }
-                },
-                "token-types": {
-                  "version": "6.2.1",
-                  "resolved": "https://registry.npmjs.org/token-types/-/token-types-6.2.1.tgz",
-                  "overridden": false,
-                  "dependencies": {
-                    "@borewit/text-codec": {
-                      "version": "0.2.3",
-                      "resolved": "https://registry.npmjs.org/@borewit/text-codec/-/text-codec-0.2.3.tgz",
-                      "overridden": false
-                    },
-                    "@tokenizer/token": {
-                      "version": "1.0.0"
-                    },
-                    "ieee754": {
-                      "version": "1.2.1",
-                      "resolved": "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz",
-                      "overridden": false
-                    }
-                  }
-                },
-                "uint8array-extras": {
-                  "version": "1.6.0",
-                  "resolved": "https://registry.npmjs.org/uint8array-extras/-/uint8array-extras-1.6.0.tgz",
-                  "overridden": false
-                }
-              }
-            },
-            "valibot": {
-              "version": "1.6.0"
-            }
-          }
+          "version": "1.0.283"
         },
         "npm-check-updates": {
           "version": "23.1.1",
@@ -264,6 +197,76 @@
               "version": "6.0.3"
             }
           }
+        }
+      }
+    },
+    "@dpuse/dpuse-shared": {
+      "version": "1.0.283",
+      "resolved": "https://registry.npmjs.org/@dpuse/dpuse-shared/-/dpuse-shared-1.0.283.tgz",
+      "overridden": false,
+      "dependencies": {
+        "file-type": {
+          "version": "22.4.0",
+          "resolved": "https://registry.npmjs.org/file-type/-/file-type-22.4.0.tgz",
+          "overridden": false,
+          "dependencies": {
+            "@tokenizer/inflate": {
+              "version": "0.6.1",
+              "resolved": "https://registry.npmjs.org/@tokenizer/inflate/-/inflate-0.6.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "debug": {
+                  "version": "4.4.3"
+                },
+                "strtok3": {
+                  "version": "10.10.1"
+                },
+                "token-types": {
+                  "version": "6.2.1"
+                }
+              }
+            },
+            "strtok3": {
+              "version": "10.10.1",
+              "resolved": "https://registry.npmjs.org/strtok3/-/strtok3-10.10.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "@tokenizer/token": {
+                  "version": "1.0.0",
+                  "resolved": "https://registry.npmjs.org/@tokenizer/token/-/token-1.0.0.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "token-types": {
+              "version": "6.2.1",
+              "resolved": "https://registry.npmjs.org/token-types/-/token-types-6.2.1.tgz",
+              "overridden": false,
+              "dependencies": {
+                "@borewit/text-codec": {
+                  "version": "0.2.3",
+                  "resolved": "https://registry.npmjs.org/@borewit/text-codec/-/text-codec-0.2.3.tgz",
+                  "overridden": false
+                },
+                "@tokenizer/token": {
+                  "version": "1.0.0"
+                },
+                "ieee754": {
+                  "version": "1.2.1",
+                  "resolved": "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz",
+                  "overridden": false
+                }
+              }
+            },
+            "uint8array-extras": {
+              "version": "1.6.0",
+              "resolved": "https://registry.npmjs.org/uint8array-extras/-/uint8array-extras-1.6.0.tgz",
+              "overridden": false
+            }
+          }
+        },
+        "valibot": {
+          "version": "1.6.0"
         }
       }
     },

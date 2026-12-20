@@ -2,9 +2,12 @@
 import { marked } from 'marked';
 import TurndownService from 'turndown';
 
+// ── DPUse Framework
+import type { ReversibleMarkdownParserInterface } from '@dpuse/dpuse-shared';
+
 // ── Tools ────────────────────────────────────────────────────────────────────────────────────────────────────────────
 
-export class Tool {
+export class Tool implements ReversibleMarkdownParserInterface {
     // ── State ────────────────────────────────────────────────────────────────────────────────────────────────────────
 
     private turndownService = new TurndownService();
